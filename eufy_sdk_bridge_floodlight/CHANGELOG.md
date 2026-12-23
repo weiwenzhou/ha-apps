@@ -1,8 +1,7 @@
 # Changelog
 
-## 1.20261123.0
+## 1.20261223.0
 
-- eufy-sdk v0.5.0 with the floodlight patch (branch patch/v0.5.0, a8c0cb36)
-- Official add-on 0.8.2 (ha-eufy-sdk-addon 2390ad6)
-- Bridge image ghcr.io/mega-yfue/ha-eufy-sdk-bridge:0.7.2
-- Share the existing control session for standalone T8420X/T8424 live video and snapshots; other camera types keep their existing routing.
+- eufy-sdk v0.6.0 with the floodlight patch (branch patch/v0.6.0, 9e6a0fd3)
+- Official add-on 0.9.0 (ha-eufy-sdk-addon abaf83f)
+- Bridge image ghcr.io/mega-yfue/ha-eufy-sdk-bridge:0.8.0
